@@ -1,0 +1,5 @@
+{
+  "name": "OpenRouter AI Hub",
+  "description": "A powerful web application for text and image generation using OpenRouter's multi-model AI API.",
+  "requestFramePermissions": []
+}
